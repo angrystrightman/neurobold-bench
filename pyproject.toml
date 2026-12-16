@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neurobold-bench"
+version = "0.1.0"
+description = "Portable six-model known-topology BOLD causal benchmark"
+requires-python = "==3.11.*"
+license = {text = "GPL-3.0-only"}
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/neurobold_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["backends: small strict method fixtures, no full scientific trajectory"]

@@ -1,0 +1,12 @@
+runs/
+.venv/
+.cache/
+.superpowers/
+**/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+verification/local/
