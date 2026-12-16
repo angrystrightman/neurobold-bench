@@ -1,0 +1,675 @@
+{
+  "copied_files": [
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/__init__.py",
+      "destination": "vendor/plrnn/plrnn_signal/__init__.py",
+      "sha256": "52b7f66d4e1e5b911aed108223ffc2a3d08e384eb6d945dae8c18ba4590f57f5"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/artifacts.py",
+      "destination": "vendor/plrnn/plrnn_signal/artifacts.py",
+      "sha256": "2653424c175d116fa3e759e6515ed338fbb41648b3ba7ae64b4fcd9dd9ceece1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/calibration.py",
+      "destination": "vendor/plrnn/plrnn_signal/calibration.py",
+      "sha256": "2d2ebce66cad76b26b474b1f01b09aa93fcabae3d356cc9dd9021281a5cd92da"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/cli.py",
+      "destination": "vendor/plrnn/plrnn_signal/cli.py",
+      "sha256": "6ea75796a4f40f600c46954cd26f28dcc7fcafce8ebb14d04f69bf283d5a8f83"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/config.py",
+      "destination": "vendor/plrnn/plrnn_signal/config.py",
+      "sha256": "1d9b98355ed60345b0510e0dda7b9242e7b7b609e321c86addd894c7d0c95498"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/continuous.py",
+      "destination": "vendor/plrnn/plrnn_signal/continuous.py",
+      "sha256": "54c4a72268805cbdbe1618888a5650d6fb09194ebae7e541db26b466b83d45e1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/diagnostics.py",
+      "destination": "vendor/plrnn/plrnn_signal/diagnostics.py",
+      "sha256": "5379abc775236b6c3587e0edc6d57fe4d35a091fd0501986944c296cf0c9eb0a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/fmri_calibration.py",
+      "destination": "vendor/plrnn/plrnn_signal/fmri_calibration.py",
+      "sha256": "42d2f831b618541f88df1191591e1f94b546ac7bcb926e14538bb65d0a8a9273"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/observation.py",
+      "destination": "vendor/plrnn/plrnn_signal/observation.py",
+      "sha256": "99c1cdb99957cd0c1eba3ae4ff606a48a16156e43bdfe0012402041c7906e926"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/octave_config.py",
+      "destination": "vendor/plrnn/plrnn_signal/octave_config.py",
+      "sha256": "59e6ae874e04ac616015c52b5d819ea3d62b8f75d322b8aad34fb5f1bfc6b238"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/simulation.py",
+      "destination": "vendor/plrnn/plrnn_signal/simulation.py",
+      "sha256": "2ddb0c70d5379a0fccc43c1a61b70caf7a37866b073eae2bb43c658b33868dbb"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/src/plrnn_signal/workflows.py",
+      "destination": "vendor/plrnn/plrnn_signal/workflows.py",
+      "sha256": "850d44bfb38a21bb6d84be22de65e7d49d6f952dc3316e098cb71edddfeb4494"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/__init__.py",
+      "destination": "vendor/ou/dccov_signalgen/__init__.py",
+      "sha256": "3940171a0f23e512f5604e5ea0c4556708cf07d554381289d142c1e04ae75326"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/artifact.py",
+      "destination": "vendor/ou/dccov_signalgen/artifact.py",
+      "sha256": "611a38e443189799f511462cef15c59e13503b2abd258feaf3a4fc1e665a04ac"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/author_fit.py",
+      "destination": "vendor/ou/dccov_signalgen/author_fit.py",
+      "sha256": "6bcb9b5ed9516d2212b70f0f82712ce27d1ba5d9a524f9646c409e2137b1fd6a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/benchmark_worker.py",
+      "destination": "vendor/ou/dccov_signalgen/benchmark_worker.py",
+      "sha256": "faa45c16f17b0cd4eff93b79b5ca147da7f1b955a730181e6bea47d9372e01a9"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/cli.py",
+      "destination": "vendor/ou/dccov_signalgen/cli.py",
+      "sha256": "60eaf18e4dcc32f7b81504a0ab8b21bcd1428b6e9eb3492e3424c74faf974bf0"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/config.py",
+      "destination": "vendor/ou/dccov_signalgen/config.py",
+      "sha256": "636d21103564326ff252f7208ede2b79b522f1888bc8a03637ad70470124f84f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/diagnostics.py",
+      "destination": "vendor/ou/dccov_signalgen/diagnostics.py",
+      "sha256": "04da1fff9a26aa607ff79bf9bb4edf0a91f9bf38af92b72f620f2596986c744f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/dynamics.py",
+      "destination": "vendor/ou/dccov_signalgen/dynamics.py",
+      "sha256": "76477a0cc991077c7996a4a34eec66f3f1f714cb4471cd63a725967a48de3873"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/generator.py",
+      "destination": "vendor/ou/dccov_signalgen/generator.py",
+      "sha256": "47a5d3e5e00ebfa1295307c090800d2cf0b40373ad55b5acdd7e9ea8990c98ce"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/hrf.py",
+      "destination": "vendor/ou/dccov_signalgen/hrf.py",
+      "sha256": "e5540215c96bd13dec3b227510bce75d1b21f1926d2e31da64448dc6cb08e657"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/observation.py",
+      "destination": "vendor/ou/dccov_signalgen/observation.py",
+      "sha256": "a8a4efd46e6da442da416db59331293a861e8b0622d1a781e36982d24033c84d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/resources/hrf_prior_spm12_r7771_10000.npz",
+      "destination": "vendor/ou/dccov_signalgen/resources/hrf_prior_spm12_r7771_10000.npz",
+      "sha256": "f041a14622b3983b3e1399d65a54b34e4731ceb297820e8b689d5397928fb25f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/simulation.py",
+      "destination": "vendor/ou/dccov_signalgen/simulation.py",
+      "sha256": "d7b74de9b7ef87a5ede21045687cff142c4f17264274d52231bfaa6da976b2f3"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/src/dccov_signalgen/visualization.py",
+      "destination": "vendor/ou/dccov_signalgen/visualization.py",
+      "sha256": "8c78ef37ebe3df23ad177129301c0e01101b2d62c6403ddd94c3e4cbcb522f39"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/LICENSE",
+      "destination": "vendor/plrnn/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/LICENSE",
+      "destination": "vendor/ou/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/LICENSE",
+      "destination": "vendor/tvb/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/LICENSE",
+      "destination": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/topology.py",
+      "destination": "vendor/topology.py",
+      "sha256": "f6cb36b4d764da6b401f462737634184c282127caf244cec214ea7cbbdca2548"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/benchmarks/neurocausalbench/src/dccov_neurocausalbench/methods.py",
+      "destination": "provenance/reference-methods/methods.py",
+      "sha256": "435654530dbaa89f7f1cdd776c58109b0b291571100fd21f433b395fe5c5cc53"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/benchmarks/neurocausalbench/src/dccov_neurocausalbench/evaluation.py",
+      "destination": "provenance/reference-methods/evaluation.py",
+      "sha256": "5f0cfcc3c46ccd642e98660025eccccdf108232884ca69ec66fd4d1269595aee"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/benchmarks/neurocausalbench/src/dccov_neurocausalbench/models.py",
+      "destination": "provenance/reference-methods/models.py",
+      "sha256": "bcbc846109013f2534aedaea3167758e0d777cb1ee51e3d1673cbe6e5db1adf2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/.worktrees/plrnn-bold-neurocausalbench-phase-d/benchmarks/neurocausalbench/uv.lock",
+      "destination": "provenance/original-locks/plrnn.lock",
+      "sha256": "676c370093d83bfd2d555082102a4ff38ce20b8a1752241d6162fc27ace09efc"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/uv.lock",
+      "destination": "provenance/original-locks/ou.lock",
+      "sha256": "e97151ee0f8ba29fe00e90ba1b869b7006314f7cffc8fd0f2f17c00186a7aa2b"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/uv.lock",
+      "destination": "provenance/original-locks/tvb.lock",
+      "sha256": "1bd125e4ca31427bc1c806108d6408363b38a2adeb58582f23bf13963375c9ce"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/benchmarks/neurocausalbench/uv.lock",
+      "destination": "provenance/original-locks/methods.lock",
+      "sha256": "56c5c416c44dda1131dd697399d482503dcaddbe5ed2977cd60dd628bbc91f5c"
+    }
+  ],
+  "protected_inputs": [
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/duration_core.py",
+      "sha256": "064cb460cf19ef6e1294e0f8034f41e6f10034000c58b62d9250c21e03d4cd2e"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/qa_duration.py",
+      "sha256": "4618bb215e61a7459777d9c09b7b32b067f54339629abdd8d1c9b20c1b07f5e2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/report_duration.py",
+      "sha256": "7b073270b1029c6e3c728cb4eb96fb03d95e94012dc92f245ac031712abfde78"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/run_duration.py",
+      "sha256": "759af1bec3ff6e0be460c3364bb734a3e6344374a23b04301b7dc4dc55b80d81"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/test_analysis.py",
+      "sha256": "50d9ecfd5ca833f11c51502769afb6677495493eafcd39cb02adc2a557e1ca90"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/test_duration.py",
+      "sha256": "18e4c1481f03db2d2392cb04e9a11cf9d50c784b25d7e43e7939bd1d3557bbf9"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/test_runner.py",
+      "sha256": "2b9e929591d83f34df264614f18281a60f446219b7533f245c041b03ea03a82c"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/test_verification.py",
+      "sha256": "ebfa479e5f51459a3c7073471a00a4195d1ac77428fde1a74f0661f62a23ea7d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_duration_ablation/verify_duration.py",
+      "sha256": "e23917f28a409f18e4648691cf6e43f4b75de2bb39926d9d5156a9d6ef712887"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/pilot_core.py",
+      "sha256": "16bccee96e044982a814fe4137d91822a4e4466425730cbce5fdafdfe5ca447e"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/qa_report.py",
+      "sha256": "3f07c2da904f86b4fe9944636bee4a2e2b97f61467cac778ea08e56ae33d259d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/report_pilot.py",
+      "sha256": "0467e5e77aab8cf1351115445b81053124c56099a405558b5321936a9efc7506"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/run_pilot.py",
+      "sha256": "1a1d5ceea0b91616b83adc736a636a60f8133cd9fb11488a5e8cf7abc87230a2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/test_pilot.py",
+      "sha256": "42ce4447e8c7cf0a554f4a17747fd68ac20957ac76be87d2a96a79aa125b7359"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/test_report.py",
+      "sha256": "3cb89f2eeed2600e2e64912de8bc6cf981bc768193fbf2d7d09b15a37755a287"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/test_saved_verification.py",
+      "sha256": "020d4bcba0e8b488602594184cf073de45b0b33633af22d6e16c15d299680270"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/bold_slow_recipe_pilot/verify_slow_recipe.py",
+      "sha256": "b5463c7617fe49552fd02f706fec4f669c62432a15ed1a92400b163931662002"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/check_delivery.py",
+      "sha256": "6a60716e1213633933e0c3929364dac019be55a6e2b1dbb0bcc7af11076c7062"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/check_interruption_report.py",
+      "sha256": "1ed5289f538c2d9208903cc0bf094ffad30a5ef05b383dc5eb9be5a0c819164b"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/check_recovery_2_delivery.py",
+      "sha256": "b49dc86c3668e409fc1f45ab04ab23c7196907d5b8a91602d37090be8802a6c5"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/interruption_report.py",
+      "sha256": "20408ff404a63b1a7528b2ab2f63e67869970b9f99c245443c46c4fc0e003f30"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/plots.py",
+      "sha256": "ad28e40c37d4c76e92cac82f90af62a5c0aa1e43a5dbf552e2ba3feceef49f38"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/prepare_recovery_2_visual_qa.py",
+      "sha256": "0c50ed7df280d3a6c7ecba231997d231f10f60c6551da5908dd0f5eb0c1d0def"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/protocol.py",
+      "sha256": "be842604234d0e7c56950ca2470b699b940f1cf57b6d3ac1c7719545ef27024c"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/recovery_2_report.py",
+      "sha256": "8774efae9540debdcad72bd404e49252f21d12112cb6b82768233a458ecaa88d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/recovery_report.py",
+      "sha256": "aa08720ca65b292112e5cd62b112223148b1157aace57937750e3f43ae3631d4"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/reporting.py",
+      "sha256": "300aac5459c56e8d03037524ea458e42c704902f13e653667e262c713d29e0bc"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_check_recovery_2_delivery.py",
+      "sha256": "bf7152eecc6b220b0967db74bae976f1cfbdbf4521b47b7f0bfc5cfd27774340"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_interruption_report.py",
+      "sha256": "db8011e1c7d9d1181072862ed4bcd9a300c7807baf9075c323e505c82cd5c531"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_protocol.py",
+      "sha256": "7147586b03cd4b625b89f2b25067ea39a91462454cf6cdb0d15ef5dd0518e088"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_recovery.py",
+      "sha256": "43ded47264baa5077fb762c381beb767835b1bad832f675ce284f31134d923fe"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_recovery_2.py",
+      "sha256": "11e5750e7bab7990833c820072756bb7bf1d63ae87570f8f4d1a720526f3f3c1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_recovery_2_report.py",
+      "sha256": "f19598c43db47e80cdb962f55dbbf1228a02fb387c086f18be502959c271e078"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_recovery_report.py",
+      "sha256": "de2f4dc3c0759292107f5781c2449223038b8cc978ccebda6f452ce3d0e6f0d5"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_reporting.py",
+      "sha256": "908b144ccf09bbf38c16170a05c47a4e2af4b79a60adadfce68bb59862daea33"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/test_workflow.py",
+      "sha256": "443271a55544c29710f851dec4b2867e57440cdd0a28536055e865782a1c7610"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/workers.py",
+      "sha256": "58c16d3eccb57dc3fa4427c56f214e1b344334eeac9e3547ade09b679b1ef970"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_closed_loop/workflow.py",
+      "sha256": "65897fc1f5c5945307a0417cab9b4080334819f61d8808234acbf181058ddb1f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/qa_rww.py",
+      "sha256": "a10a804ad211b475f2659c08724338fccc778a2967ce6b5cb7f799d368559f6f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/report_rww.py",
+      "sha256": "b6b1b8281e136379c96e1f57f81c934d00c7c13108281d3634063f990fd850ff"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/run_rww.py",
+      "sha256": "6e31506e53739f0ad60e0d23789a4bfcf8c83f93d662cddf7b2645661863cf8a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/rww_core.py",
+      "sha256": "b7197e27cc7b93b5ceb305772d5c9cb2ed714faaeca396e67d7cc3514dda9fc1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/test_report_rww.py",
+      "sha256": "b2516c01ce4295ff468be3044e5f6e33cf53d79091331be389b4e95b14f98c6f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/test_run_rww.py",
+      "sha256": "91c5faa95c342749de074c3076479796f0d0f819e63d0e7e7983a88140d705b7"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/test_rww.py",
+      "sha256": "331d741415cda62b3c5e16a451d4d21c90a57e775cdf2da8efddcd8f0a9469df"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/verify_docs.py",
+      "sha256": "00a97a7ec9a6d577bc7b31848ee390fd70d90ebf7eb6561cab2033b436eaed40"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_bold_granger_pilot/write_report.py",
+      "sha256": "d8dacc211408afb515b063133dd217ddb8ca3274d951a29cc72aceec37f5006d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_figures.py",
+      "sha256": "7503cb5c6a6dca7064d16c2ccfb02a292f15804a5c1ce46ddafed8ff8a84f0e9"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_methods.py",
+      "sha256": "236b5d55f648914b27ba251bf093f823dc2f862d221e14863615af5ffb25adfc"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_protocol.py",
+      "sha256": "da5b598676a4b17933512d8073a4cdf6768df697b695f71d9f5d7f4c049d368e"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_qa.py",
+      "sha256": "d5da0b5568d002f396e846a97a6c15819dea6ec0f5900cb2abfc1633554a1b3d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_report_text.py",
+      "sha256": "52f29b7a26e8a18a9a1c98eeb00055ff7d3c9ce266273961d7d0bda86ea03a6f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_reporting.py",
+      "sha256": "076303c2dc9e643f89d4b85e0afba0049f092308f3313d84686c52795a35c6ee"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/ei_workers.py",
+      "sha256": "8578bbb63c64a46ef3e0b759999f61c019647255d8977b85d0f79bc56da2ec04"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/finish_saved_report.py",
+      "sha256": "4fbd5a31a534c6b73b1299a5e10687edaa608c0524defe7a2c1f3fed2a801bf3"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/test_methods.py",
+      "sha256": "136867d05d89f735b81428a2b801a6eea0451a2da79e34fe571ade515dff8362"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/test_protocol.py",
+      "sha256": "711894dc2fc836c5f1156729ae30ca6f8261f0b7dd6d3720fde9b970533424d3"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/test_reporting.py",
+      "sha256": "a972213f2f65977983a3f7900c588dfb5107521594e3a3449c943755cd0cd5c4"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/test_workers.py",
+      "sha256": "a60672fbf045473b4ea928b93fb7f7673eee1bbebd1df75c6d489666861115b6"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/test_workflow.py",
+      "sha256": "7771edcdfcff4dc763d6c4d9ef1fe8f5c20f1143bd63e82e6e37c5fb8be08cf3"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_closed_loop/workflow.py",
+      "sha256": "bb91d95271656b616a85c6472a61b33d955a958e1535eeadec306ad5b3d808c2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/ei_core.py",
+      "sha256": "ea99c7742fa8a48688e72b1676049450316118f734e0c060429884498f34f265"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/qa_ei.py",
+      "sha256": "7f933b636aeb0bca9af45b4ba6556aa4925fda505878442c1959991c918bbc98"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/report_ei.py",
+      "sha256": "c46a7b7fc682d1302ab4d4963a62d8c5d055b1d6558d49b7d54e9aa08283a5f7"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/run_ei.py",
+      "sha256": "9f35fecc5db3a9ed4c8db8341579d66c041e0a621fe8478dfc6fbb28deae30a3"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/test_core.py",
+      "sha256": "f863543d19f31232b3b314f6dd9273b572f46cf7565651aa30a8d315fb7f5db2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/test_report.py",
+      "sha256": "534890bbb3b0e31f7a8ac72d312ff63de80ecf8f435d09b3ba61d1feff7cc0db"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/test_runner.py",
+      "sha256": "c6cdbaf8c2bc3f4f6ede20246760f937063b96d5195fe29cb7d3c60186e4d96e"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/rww_ei_bold_granger_pilot/write_report_ei.py",
+      "sha256": "8fecc26a0cb23b3c5f71fa46b15741774a59f14fd3d89c02781ddec0bdbec26f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/authorized_resume.py",
+      "sha256": "473cdf7da82215fc61d07ef74bdbf4993c5bddb14adf17c19fb4ee48cdf7cfe1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/execution_guard.py",
+      "sha256": "3d61116e3760990895220d26b4d339a01f3c18cad4548b71cd5b746de9a85ba5"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/finish_saved_report.py",
+      "sha256": "2d4feefe226711fc6e34c405d1242a1a72243756ac19f9e10f450cbf9b5e307d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_authorized_resume.py",
+      "sha256": "f25ffe7c1c33a0e67b5fd084b99d76a90eec1000cfca1578eb0fea9ea48e3b59"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_diagnostics.py",
+      "sha256": "7d3c93e528980a1b7f351e6e90013f8423d04edb8e66484490d6e88999efe47a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_execution_guard.py",
+      "sha256": "2e3da06db071d7db4fdcffabdf73a2abdf80091015523186863130e2d6064f7d"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_methods.py",
+      "sha256": "680de38f4157e0ebfb40722228b642b7566d669f980fdb7c54306255718f9e5a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_protocol.py",
+      "sha256": "e5a2944112e6ffb6768cc99cc494ec9a1c357207b3ea519e64a3137efa53d428"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_reporting.py",
+      "sha256": "ada1566afc3eecddd529aba171840081f17825d142abfae50c9cac4af001befc"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_workers.py",
+      "sha256": "db02189f2a048a21f2cf249c7be7a2a9fc401cfbb699f1209763f454e1a8d103"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/test_workflow.py",
+      "sha256": "12ed93a49da42b8243b921616c9365f6b8f3999245f0e2a8dbbad710e58f5173"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_diagnostics.py",
+      "sha256": "8c45bb557a8681964ab9561f22ef60dea176a15cf16cb4e8b3cfcaa14d34da1f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_figures.py",
+      "sha256": "1f1df3441bd6522d32133618a5dbfff1349688c2bd1538d311e47aa3e00cdcb1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_methods.py",
+      "sha256": "593a273be631cabbeb9d75e2e9cf7041529688c18fb89570e3b06aa40c4d291a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_protocol.py",
+      "sha256": "86addfde6d31861e64a03d635ef394cda017a4cff5cfde72d1c3972b66241cd2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_qa.py",
+      "sha256": "32934473c6fab9a67d4d261ad7e071ed6adc6896db1b3fa1191ce5da3c0f45d0"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_report_text.py",
+      "sha256": "5905804849420a519b734addf07522c4766dfb891f25f7a5bfb9c369e7a1fd3f"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_reporting.py",
+      "sha256": "298889f5e5faa03cd6744d8e509920f5cc2bb29c4ceae17d8246e967a64d615a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/wc_workers.py",
+      "sha256": "e3a81fa8e502ad8f8f55c9581de5a2897d218670bb299aa3a73be75bcc4f296a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_closed_loop/workflow.py",
+      "sha256": "802a7a4dffb999641d703fd3f130211680d32f0034558bc044eef4891be896ba"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/qa_wc.py",
+      "sha256": "065cea0790a7c06b9dc1439e9594edda0fb6eb2be860c2e3f1109dfa7d0e4b38"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/report_wc.py",
+      "sha256": "0f165d89fb910dc19bc81210b3a5649a8c4afa929bbfd776f66681f5c2be9d9a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/run_wc.py",
+      "sha256": "d50668735c50ee4eb190309fe312259c8f4a1b1107241d7a728c205d4060d249"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/test_method.py",
+      "sha256": "f48d06d69b054cb026e4c3ad8e0d71638e6e4feb9f1d82038c2f0e5d28795fd8"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/test_report.py",
+      "sha256": "8e57c3f351fa60c55bb2ad20fb5f27f660b1c7622d48c91c4d3cfc3fa401ff11"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/test_wc.py",
+      "sha256": "38206b49c4f854ee67c308007c33fb1b28be92f34213519cc27e6c5b653e9d1a"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/visual_contact_wc.py",
+      "sha256": "39d6cfbcb808b1931d0463a3e24e4761afe66cab1a3fe32a61038aecd80f0c89"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/wc_core.py",
+      "sha256": "14601a5d0320d748a27dbc7a96927aabf18c36b95237b4b677dec73d0c9b3f30"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/experiments/wilson_cowan_bold_granger_pilot/write_report_wc.py",
+      "sha256": "f58ecd4a8c1bc99dcb105ee3727305448b9c8c8639d4fab9fa1a80cdc88f57a9"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/pyproject.toml",
+      "sha256": "7a063759d48c09a070cd545cefe7ecc34477eddfb8d6afb2865f68256cc7955b"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/__init__.py",
+      "sha256": "55b02d1a4c4f56d3319116837f4aabcfa50b2bc2038deaf11924ca425bda1b3c"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/artifact.py",
+      "sha256": "e0776cbea3d53783ab4362c82d37f3b6ea061d404b8da0199d88c40b2c99e694"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/cli.py",
+      "sha256": "f1c7bf18633421d0985e7ab3ed67533f38e7ccfedcf10aa3092a17a9a18aeb15"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/generation.py",
+      "sha256": "840501deae14294a1425b0df3dc65269094c2c3de152d7bf313b5fa6031710b1"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/grid.py",
+      "sha256": "32f9c92dedb7e2c01ffde7cfb4f16007ea8a1b999567e840f256155bee91d241"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/identity.py",
+      "sha256": "5ba2eb61bed46abfbfc80f12f283aa0e3b8202400bc41ff7f9cbf60adde71dfb"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/methods_bridge.py",
+      "sha256": "a0f39cc4f464c0d4ff6a33232607014168c1afa9659e36876b9aac6f5ccce593"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/numerics.py",
+      "sha256": "9a729a12f5c262450f94efc843d07c8fcc9ae41bc4d6871e447681e8da0c8f2b"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/preflight.py",
+      "sha256": "3e2e9a77776e216c924d89a2ef7b8051e8bb57806b71bd170848dc4484ea8462"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/quality.py",
+      "sha256": "459356ddc43e5f8704501d30b521b69a12ee09d541adc7ce25a54d08595e77d4"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/reporting.py",
+      "sha256": "568cbdcf5c6a38976ec95be4b038239230a3ab66af20efb8046524b87f9114ed"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/temporal_average_debug.py",
+      "sha256": "035d314e1bef4b6f7dd41f70055d2ebcc648b6ddc725f7ab0f1a13055806ee19"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/temporal_average_figures.py",
+      "sha256": "d40bc24c12f8edf30cf6101524f762d810c4a0824f0f7e03ac2b2119e17e6adb"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/topology.py",
+      "sha256": "f6cb36b4d764da6b401f462737634184c282127caf244cec214ea7cbbdca2548"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/code/Q4/TVB_REGION_RAW/src/tvb_region_raw/workflow.py",
+      "sha256": "59150568ecc38b6eba1f31de7ef1e6e7cf8eed62c68312b76feb2d2c5a3618a5"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/pyproject.toml",
+      "sha256": "22be46804fd428b6026daf782ae276f48b952581a0357c4568231382a5734541"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/coworker/liuxiang/Q5_results/main_result_packs/dCCov_rsfMRI/code/signalgen/pyproject.toml",
+      "sha256": "f745a35b514a334fbb986b50449f2416a0b5931c92f47a3c00a53d90d1310fe6"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/reports/2026-12-16-plrnn-ou-short-burnin-pilot/REPORT.md",
+      "sha256": "c6e8788108869a439a3889753ba2682212ff9958b3e1d2a14f09f35347e044b2"
+    },
+    {
+      "source": "/data/shared/sunyirong/brain_signal_generation/reproduction_signal_generation/reports/2026-12-16-plrnn-ou-short-burnin-pilot/pilot.py",
+      "sha256": "400bd15f2555d07cc5e6635cade450461c699a214067e17532ea198756b0aba4"
+    }
+  ],
+  "source_commits": {
+    "plrnn": "f42ae05b017225deedf911e663d3f96cff8578a8",
+    "ou": "0ca1acc7506a027cdab8f36a093abda5c94f6676",
+    "tvb_project_base": "bbfa64d90410f729d47ceab6017493cbca3b127c",
+    "tvb_upstream": "fe9e4d4c65b5a5ec85ae802b66e560e808450556"
+  },
+  "note": "Historical experiment files may be untracked: file hashes, not base commit alone, identify their content. Original paths are provenance only. No original artifact mutation."
+}
