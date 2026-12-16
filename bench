@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""Run from any current directory; no historical paths or Python packages needed."""
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'src'))
+from neurobold_bench.cli import main
+main()
