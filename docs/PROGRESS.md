@@ -13,7 +13,7 @@
 
 ## Final delivery checks
 
-Clean-checkout environment installation and relocated saved-data verification/reporting are the remaining acceptance step. Full grid: NOT RUN.
+Clean-checkout environment installation and relocated saved-data verification/reporting passed at checkout `eea0196282e6850cab7585e056207ed2faa76794`. All659 smoke artifact files match byte-for-byte; five rebuilt CSV tables match exactly. New virtual environments reuse only the public package download cache, not historical scientific environments. The25 quick tests also pass from that checkout. Full grid: NOT RUN.
 
 ## Post-smoke non-scientific fixes
 

@@ -30,37 +30,37 @@
 ## Task 1: Configuration, sources and environments
 
 Interfaces: model_config(name), build_grid(profile, models), timing(config); frozen source inventory; four uv environments.
-- [ ] Write and run failing grid/time/config/identity tests.
-- [ ] Freeze copied cores and sources; implement explicit six-model configuration and environment bootstrap.
-- [ ] Verify 900/3600/18000 counts, exact periods and lock identities; commit.
+- [x] Write and run failing grid/time/config/identity tests.
+- [x] Freeze copied cores and sources; implement explicit six-model configuration and environment bootstrap.
+- [x] Verify 900/3600/18000 counts, exact periods and lock identities; commit.
 
 ## Task 2: Generation and observations
 
 Interfaces: generate(model_config, condition, stage, storage), observe(clean, base, noise), publish(stage, destination).
-- [ ] Write failing observation, monitor, parameter and storage tests.
-- [ ] Implement six adapters, native TVB Bold only, online diagnostics, lightweight/full recording, paired noise and translation-first standardization.
-- [ ] Run tests; commit. No full-length scientific generation before the smoke task.
+- [x] Write failing observation, monitor, parameter and storage tests.
+- [x] Implement six adapters, native TVB Bold only, online diagnostics, lightweight/full recording, paired noise and translation-first standardization.
+- [x] Run tests; commit. No full-length scientific generation before the smoke task.
 
 ## Task 3: Methods, orchestration and verification
 
 Interfaces: execute_method(name,input,stage), run(config,out,budget,workers,resume), verify(run).
-- [ ] Write failing method isolation, evaluation, budget, corruption, resume and checkpoint tests.
-- [ ] Implement strict five-backend protocol, subprocess supervision, immutable checkpoints and read-only verification.
-- [ ] Run small saved/synthetic method fixtures and all tests; commit.
+- [x] Write failing method isolation, evaluation, budget, corruption, resume and checkpoint tests.
+- [x] Implement strict five-backend protocol, subprocess supervision, immutable checkpoints and read-only verification.
+- [x] Run small saved/synthetic method fixtures and all tests; commit.
 
 ## Task 4: Reporting and documentation
 
 Interfaces: report(run,new_output), CLI setup/doctor/plan/run/verify/report/read.
-- [ ] Write failing saved-result reporting, paired-difference and link tests.
-- [ ] Implement tables, figures, Chinese report, README and COWORKER_GUIDE.md. No AGENTS.md.
-- [ ] Test and commit.
+- [x] Write failing saved-result reporting, paired-difference and link tests.
+- [x] Implement tables, figures, Chinese report, README and COWORKER_GUIDE.md. No AGENTS.md.
+- [x] Test and commit.
 
 ## Task 5: Smoke, relocation and final review
 
-- [ ] Execute six full-duration parents and120 method attempts within2h, once only; preserve true failures.
-- [ ] Verify saved artifacts, figures, links, count/time contracts and source protection.
-- [ ] Clean checkout installation and saved-data verification/report rebuild; no second scientific generation.
-- [ ] Build/compileall/lock check/full tests/self-review; commit delivery evidence and hand off local branch only.
+- [x] Execute six full-duration parents and120 method attempts within2h, once only; preserve true failures.
+- [x] Verify saved artifacts, figures, links, count/time contracts and source protection.
+- [x] Clean checkout installation and saved-data verification/report rebuild; no second scientific generation.
+- [x] Build/compileall/lock check/full quick suite/self-review; delivery evidence is in verification/ and docs/DELIVERY.md. Full-grid slow science is NOT RUN.
 
 ## Acceptance
 

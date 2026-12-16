@@ -1,0 +1,16 @@
+{
+  "artifact_files_exact": 659,
+  "checkout_commit": "eea0196282e6850cab7585e056207ed2faa76794",
+  "errors": [],
+  "passed": true,
+  "rebuilt_tables_exact": {
+    "conditions.csv": true,
+    "metrics.csv": true,
+    "paired_noise.csv": true,
+    "parents.csv": true,
+    "runtime.csv": true
+  },
+  "runtime_identity_sha256": "ae68ad2dad340dd4e48f7c2d195e230e41392c876c97ea5c79208f1e0acaf624",
+  "scope": "same-host clean-checkout setup + saved-data relocation/verify/report only; no new scientific generation or fit; no PNG byte-equality claim",
+  "setup": "actual ./bench setup with new four virtual environments; existing public-package uv download cache reused via symlink"
+}
