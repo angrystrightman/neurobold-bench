@@ -1,0 +1,35 @@
+[
+  {
+    "name": "simulate_reduced_wong_wang.ipynb",
+    "url": "https://raw.githubusercontent.com/the-virtual-brain/tvb-root/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_documentation/demos/simulate_reduced_wong_wang.ipynb",
+    "commit": "fe9e4d4c65b5a5ec85ae802b66e560e808450556",
+    "upstream_full_bytes": 329503,
+    "upstream_full_sha256": "0fd43be8b3fee87c48f85b60ff418d5487b8a0526ea7406f8ffff07a357c8045",
+    "source_only_sha256": "2a8bef996aea006813ee8520180e8591e1a69c34346383e79d3b5394a3828042",
+    "executed": false,
+    "external_review_source_only_path": "evidence/official-notebooks/simulate_reduced_wong_wang.ipynb.source.json",
+    "source_only_included_in_repository": false
+  },
+  {
+    "name": "remake_figure_WilsonCowan.ipynb",
+    "url": "https://raw.githubusercontent.com/the-virtual-brain/tvb-root/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_documentation/demos/remake_figure_WilsonCowan.ipynb",
+    "commit": "fe9e4d4c65b5a5ec85ae802b66e560e808450556",
+    "upstream_full_bytes": 1090686,
+    "upstream_full_sha256": "c54ac5ec7355c85f446b855de73c39d3aefaae082e7bd0b6bdcc6be947263b7d",
+    "source_only_sha256": "5897babe1978fab0c77ee661093a1241e5d51303cc4bb983924c3b969dddfc70",
+    "executed": false,
+    "external_review_source_only_path": "evidence/official-notebooks/remake_figure_WilsonCowan.ipynb.source.json",
+    "source_only_included_in_repository": false
+  },
+  {
+    "name": "simulate_region_bold_stimulus.ipynb",
+    "url": "https://raw.githubusercontent.com/the-virtual-brain/tvb-root/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_documentation/demos/simulate_region_bold_stimulus.ipynb",
+    "commit": "fe9e4d4c65b5a5ec85ae802b66e560e808450556",
+    "upstream_full_bytes": 179430,
+    "upstream_full_sha256": "454ccbaf3cdff56befb644409ff207c2b9b0f656cdaca225f7fd82487bd55d88",
+    "source_only_sha256": "4ef41964871ce3e30ae2b32acf66b8c7641154faec6bc391680eaebee85c2980",
+    "executed": false,
+    "external_review_source_only_path": "evidence/official-notebooks/simulate_region_bold_stimulus.ipynb.source.json",
+    "source_only_included_in_repository": false
+  }
+]

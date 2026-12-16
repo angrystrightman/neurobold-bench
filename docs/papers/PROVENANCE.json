@@ -1,0 +1,646 @@
+{
+  "schema": "neurobold-paper-admission-1.0",
+  "date": "2026-12-16",
+  "user_decision": "A and B, including all eight PDFs, approved for local admission",
+  "repository_baseline_commit": "d3ff5831adbaf5994019b6a268b55adc2ebbda74",
+  "repository_baseline_branch": "feat/unified-bold-bench",
+  "review_pack_id": "2026-12-16-neurobold-paper-review",
+  "review_pack_manifest_sha256": "657ebc232b823d384795b72d555df5e238f814feddd7428f1b88963c4729c1de",
+  "review_input_lock_sha256": "225a3e9091dbca8a6202e61f2c9456f0ba71d4dab5950489ca8a1f272b6673b8",
+  "review_additional_inputs_sha256": "118f070ad8b1b468bcbe4b9cce9fcc18afb31f19f0a14b2cdfa78d0cf1db13fc",
+  "scope": "Documentation and unchanged PDFs only; no new science or license grant; no commit or push in this admission",
+  "self_hash": "Intentionally excluded; recorded in external admission acceptance receipt",
+  "installed_files": [
+    {
+      "path": "ADMISSION.md",
+      "bytes": 4267,
+      "sha256": "6195cf6120275d965200f57bc61a1b702870a446eb1a342f68af974d51945991",
+      "transfer": "new_admission_record"
+    },
+    {
+      "path": "EVIDENCE_INDEX.md",
+      "bytes": 8174,
+      "sha256": "296736ec7bdfb210c709a0a8cd950f4c47fd4d263285533b8b5c94ad81f756a2",
+      "review_relative_path": "EVIDENCE_INDEX.md",
+      "review_sha256": "4ab2e21cf970424d8e3df49fb568a2e9471961bd69be73d04ff9fa187a8648de",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "PARAMETER_PROVENANCE.md",
+      "bytes": 4894,
+      "sha256": "4374296786f501d3320acd31275e6eed7eb0d7318b719b0441859c49e2e5e13e",
+      "review_relative_path": "PARAMETER_PROVENANCE.md",
+      "review_sha256": "4374296786f501d3320acd31275e6eed7eb0d7318b719b0441859c49e2e5e13e",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4550,
+      "sha256": "62cfac3884e5618273f247f897373aea1510033689fb74dbfdc6e1958547fac0",
+      "review_relative_path": "README.md",
+      "review_sha256": "9c82653d3c660714dc004135c19e875ba3429095dda69753f8dc78672974aaaf",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "SHARED_BOLD_OBSERVATION.md",
+      "bytes": 5474,
+      "sha256": "e0111b100815bb747ea5fcd0eb1f082de73a7ad60980f92ac04ff22f5746b4ec",
+      "review_relative_path": "SHARED_BOLD_OBSERVATION.md",
+      "review_sha256": "e0111b100815bb747ea5fcd0eb1f082de73a7ad60980f92ac04ff22f5746b4ec",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "SOURCE_NOTES.md",
+      "bytes": 3826,
+      "sha256": "73f91919a59e89071528576aaaa88e27e3007d6412085af364987a2e521b94e7",
+      "review_relative_path": "SOURCE_NOTES.md",
+      "review_sha256": "36bb7e332a1d7f8b8a38bc8fd5864f26849e1fb135dceca57567112895ea664f",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "analyses/01_PLRNN_BOLD.md",
+      "bytes": 6178,
+      "sha256": "dc14a6b892e2870696b0a3627240bc6848a3d1f087e939b0521a28caf7f1f1f4",
+      "review_relative_path": "analyses/01_PLRNN_BOLD.md",
+      "review_sha256": "932801d7e28e2dd8ed85f416b32c42c840de3bdd67a222a702d53baed7bb55c1",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "analyses/02_OU_FIR_BOLD.md",
+      "bytes": 6155,
+      "sha256": "73e535e3b1f571fe5b9d424a14989e1e7b061279429113cdf1a40eca676a8c4f",
+      "review_relative_path": "analyses/02_OU_FIR_BOLD.md",
+      "review_sha256": "73e535e3b1f571fe5b9d424a14989e1e7b061279429113cdf1a40eca676a8c4f",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "analyses/03_TVB_Generic2D_BOLD.md",
+      "bytes": 6085,
+      "sha256": "db04cea91e9d18900f0386d6b52cb2e3838b10cd68d1ac5e74c75ce3d1ae63f3",
+      "review_relative_path": "analyses/03_TVB_Generic2D_BOLD.md",
+      "review_sha256": "db04cea91e9d18900f0386d6b52cb2e3838b10cd68d1ac5e74c75ce3d1ae63f3",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "analyses/04_TVB_RWW_BOLD.md",
+      "bytes": 5165,
+      "sha256": "f33520b9e20b05dbfa4c69b6e510051ea9a13df44297fc9cf472058256a18d7b",
+      "review_relative_path": "analyses/04_TVB_RWW_BOLD.md",
+      "review_sha256": "f33520b9e20b05dbfa4c69b6e510051ea9a13df44297fc9cf472058256a18d7b",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "analyses/05_TVB_RWW_EI_BOLD.md",
+      "bytes": 5335,
+      "sha256": "d280edff9dee21d483466b99acce0d8214cf06809a1c79ab32e39a72ed0e826f",
+      "review_relative_path": "analyses/05_TVB_RWW_EI_BOLD.md",
+      "review_sha256": "d280edff9dee21d483466b99acce0d8214cf06809a1c79ab32e39a72ed0e826f",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "analyses/06_TVB_Wilson_Cowan_BOLD.md",
+      "bytes": 5170,
+      "sha256": "0f443e9223c59fadf3a40834a260fee20df2039bf8dada853266cd48b21819dc",
+      "review_relative_path": "analyses/06_TVB_Wilson_Cowan_BOLD.md",
+      "review_sha256": "0f443e9223c59fadf3a40834a260fee20df2039bf8dada853266cd48b21819dc",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "bibliography.json",
+      "bytes": 11471,
+      "sha256": "11815a4657cf7f3d2358ffa0e9e691bf5cd53a1512abbba96daf5ee034e602d8",
+      "review_relative_path": "bibliography.json",
+      "review_sha256": "f0f37f49e7cb37b3fc2e4277d1b8448ede2d99feae0808b9489ecc29f9380250",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "evidence/current_models.json",
+      "bytes": 4955,
+      "sha256": "a56ad7d07cc5162ede928fd4a2b6b5d61f007dbda84f90fac3b8728428a850fe",
+      "review_relative_path": "evidence/current_models.json",
+      "review_sha256": "a56ad7d07cc5162ede928fd4a2b6b5d61f007dbda84f90fac3b8728428a850fe",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "evidence/official_notebooks.json",
+      "bytes": 2110,
+      "sha256": "79172c8f4df1284917cea86a8f8fcb76aaba30c3fd4e8323ecb607cb64c6289e",
+      "review_relative_path": "evidence/official_notebooks.json",
+      "review_sha256": "067e9624be813640321b9a6eff0412ab1c9c5650db8d6c0fa1c41247dd3c64b6",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "evidence/parameter_inventory.csv",
+      "bytes": 26694,
+      "sha256": "d17ae9a87c6ac079f47a9e1da96ad4144de20dfc03b6c9c23044c2d3c0f6c7a5",
+      "review_relative_path": "evidence/parameter_inventory.csv",
+      "review_sha256": "d17ae9a87c6ac079f47a9e1da96ad4144de20dfc03b6c9c23044c2d3c0f6c7a5",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "evidence/source_checks.json",
+      "bytes": 1550,
+      "sha256": "a2f9bf95ea7d7c0664758e2449ba78dba1ecfc915b45afa5ba5a5df06bd512de",
+      "review_relative_path": "evidence/source_checks.json",
+      "review_sha256": "fe2573bbd710c1bf51ff835e2cb5a461b8880011b8dcf8953247c4af5114b8dc",
+      "transfer": "portable_navigation_or_admission_metadata_only"
+    },
+    {
+      "path": "pdf/Benozzo2024.pdf",
+      "bytes": 1378343,
+      "sha256": "c013a540595252fb34604aaca1003614ffb1e231c1e7700c292bf2d268aedadf",
+      "review_relative_path": "pdf/Benozzo2024.pdf",
+      "review_sha256": "c013a540595252fb34604aaca1003614ffb1e231c1e7700c292bf2d268aedadf",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/Deco2013.pdf",
+      "bytes": 2902508,
+      "sha256": "3da0d73ee403c1ee9b2dced09532d7bd886ef119541a7d98d2daf674ef219a0e",
+      "review_relative_path": "pdf/Deco2013.pdf",
+      "review_sha256": "3da0d73ee403c1ee9b2dced09532d7bd886ef119541a7d98d2daf674ef219a0e",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/Deco2014.pdf",
+      "bytes": 2270290,
+      "sha256": "373e482b942e3f350b27227e2d0a92b36cce2f21e7e27665ea6baa31977724e1",
+      "review_relative_path": "pdf/Deco2014.pdf",
+      "review_sha256": "373e482b942e3f350b27227e2d0a92b36cce2f21e7e27665ea6baa31977724e1",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/Friston2000.pdf",
+      "bytes": 223647,
+      "sha256": "1f0a912ddf7667d2a14b3669125933bb3c9ec2efa05cad4251e34a349d37cb85",
+      "review_relative_path": "pdf/Friston2000.pdf",
+      "review_sha256": "1f0a912ddf7667d2a14b3669125933bb3c9ec2efa05cad4251e34a349d37cb85",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/Koppe2019.pdf",
+      "bytes": 5280530,
+      "sha256": "0da9faf971b7eceaa35db306f4ce4a4cf5f7ba4fd65f849308e3b092c220f132",
+      "review_relative_path": "pdf/Koppe2019.pdf",
+      "review_sha256": "0da9faf971b7eceaa35db306f4ce4a4cf5f7ba4fd65f849308e3b092c220f132",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/SanzLeon2013.pdf",
+      "bytes": 3777987,
+      "sha256": "3f4ea61122b75afa704b72c414f262c8ef869f7dc7c5a6a5621ad41ae33682e1",
+      "review_relative_path": "pdf/SanzLeon2013.pdf",
+      "review_sha256": "3f4ea61122b75afa704b72c414f262c8ef869f7dc7c5a6a5621ad41ae33682e1",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/WilsonCowan1972.pdf",
+      "bytes": 5211006,
+      "sha256": "2e685e9ee6a35882b1b3329e6378833d26187bae045895fb19ceecea7f970bdd",
+      "review_relative_path": "pdf/WilsonCowan1972.pdf",
+      "review_sha256": "2e685e9ee6a35882b1b3329e6378833d26187bae045895fb19ceecea7f970bdd",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "pdf/WongWang2006.pdf",
+      "bytes": 1580248,
+      "sha256": "b3e1058f23bb300306923e057c056dba7ef177424f0369e73c7bab69ea6f9e75",
+      "review_relative_path": "pdf/WongWang2006.pdf",
+      "review_sha256": "b3e1058f23bb300306923e057c056dba7ef177424f0369e73c7bab69ea6f9e75",
+      "transfer": "byte_identical"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 3454,
+      "sha256": "97dbae0ea805faed48c95bc2f83a9dc1a3b3ce07bf0367e1123f16dc4b920aa0",
+      "review_relative_path": "references.bib",
+      "review_sha256": "97dbae0ea805faed48c95bc2f83a9dc1a3b3ce07bf0367e1123f16dc4b920aa0",
+      "transfer": "byte_identical"
+    }
+  ],
+  "reviewed_source_identities": [
+    {
+      "bytes": 4955,
+      "sha256": "a56ad7d07cc5162ede928fd4a2b6b5d61f007dbda84f90fac3b8728428a850fe",
+      "kind": "repository_source",
+      "path": "configs/models.json"
+    },
+    {
+      "bytes": 19941,
+      "sha256": "0c522d13200698a466cedfda09fedab81e56b6c6d8ea9f3485185800a78feb9f",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/datatypes/equations.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/datatypes/equations.py"
+    },
+    {
+      "bytes": 22441,
+      "sha256": "e61e31d831866509576c39b682e6c23da3e4f1db22eb4d3eb05ab19fc09d799b",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/integrators.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/integrators.py"
+    },
+    {
+      "bytes": 24918,
+      "sha256": "7e0aaf02d97555d4e43128b9939e98fb56541c6f2d7b4a02ec0d1afe8ff8e179",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/models/oscillator.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/models/oscillator.py"
+    },
+    {
+      "bytes": 18150,
+      "sha256": "d793788c6a34712d0710b9161082f33a5d58afa1b3ea5b7881538faaa0238885",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/models/wilson_cowan.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/models/wilson_cowan.py"
+    },
+    {
+      "bytes": 7469,
+      "sha256": "e9bb34d20fb962ec32151548875f7fb70e6ada5e2239682cc5359978e7edd3f1",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/models/wong_wang.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/models/wong_wang.py"
+    },
+    {
+      "bytes": 19168,
+      "sha256": "1c1b2dd7e3ec88a2f9477a9c933e84279a3da4431a1e253f9ad67571844dc224",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/models/wong_wang_exc_inh.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/models/wong_wang_exc_inh.py"
+    },
+    {
+      "bytes": 43705,
+      "sha256": "2314e7e9a3f5d780455c15aaadd16c402d8e01646707786668f5c7ad96d309d5",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/monitors.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/monitors.py"
+    },
+    {
+      "bytes": 10525,
+      "sha256": "10faa0ced0ec9d6c4dbc81eb18afa46ee43318697e20dddf250698bc119a6842",
+      "kind": "fixed_tvb_installed_source",
+      "source_id": "tvb/simulator/noise.py",
+      "upstream_url": "https://github.com/the-virtual-brain/tvb-root/blob/fe9e4d4c65b5a5ec85ae802b66e560e808450556/tvb_library/tvb/simulator/noise.py"
+    },
+    {
+      "bytes": 484,
+      "sha256": "543cde52e05aba97a04d02814c5dc00efb319c95c4b0bacc93abe26856eceb68",
+      "kind": "repository_source",
+      "path": "provenance/direction-fixture-source.json"
+    },
+    {
+      "bytes": 6111,
+      "sha256": "05539b3210ba96c3e5196fd9250f5298d081c1ee654208e1e94ce208edc553ef",
+      "kind": "repository_source",
+      "path": "provenance/import_sources.py"
+    },
+    {
+      "bytes": 102866,
+      "sha256": "56c5c416c44dda1131dd697399d482503dcaddbe5ed2977cd60dd628bbc91f5c",
+      "kind": "repository_source",
+      "path": "provenance/original-locks/methods.lock"
+    },
+    {
+      "bytes": 62377,
+      "sha256": "e97151ee0f8ba29fe00e90ba1b869b7006314f7cffc8fd0f2f17c00186a7aa2b",
+      "kind": "repository_source",
+      "path": "provenance/original-locks/ou.lock"
+    },
+    {
+      "bytes": 119422,
+      "sha256": "676c370093d83bfd2d555082102a4ff38ce20b8a1752241d6162fc27ace09efc",
+      "kind": "repository_source",
+      "path": "provenance/original-locks/plrnn.lock"
+    },
+    {
+      "bytes": 101165,
+      "sha256": "1bd125e4ca31427bc1c806108d6408363b38a2adeb58582f23bf13963375c9ce",
+      "kind": "repository_source",
+      "path": "provenance/original-locks/tvb.lock"
+    },
+    {
+      "bytes": 4319,
+      "sha256": "5f0cfcc3c46ccd642e98660025eccccdf108232884ca69ec66fd4d1269595aee",
+      "kind": "repository_source",
+      "path": "provenance/reference-methods/evaluation.py"
+    },
+    {
+      "bytes": 9004,
+      "sha256": "435654530dbaa89f7f1cdd776c58109b0b291571100fd21f433b395fe5c5cc53",
+      "kind": "repository_source",
+      "path": "provenance/reference-methods/methods.py"
+    },
+    {
+      "bytes": 1608,
+      "sha256": "bcbc846109013f2534aedaea3167758e0d777cb1ee51e3d1673cbe6e5db1adf2",
+      "kind": "repository_source",
+      "path": "provenance/reference-methods/models.py"
+    },
+    {
+      "bytes": 745,
+      "sha256": "67441ff28c8cd65be9511e8fd6cc3755b343b968f577653a35b2f3e81cc919ee",
+      "kind": "repository_source",
+      "path": "provenance/repair_method_seed.py"
+    },
+    {
+      "bytes": 45135,
+      "sha256": "56b92e64e5481214c3f3b34c027f5e4e6cc6c968fd467729c5c48722c6341cc1",
+      "kind": "repository_source",
+      "path": "provenance/sources.json"
+    },
+    {
+      "bytes": 94,
+      "sha256": "b4a97cec43a940cbb19704841a02bea8b3372d37a5f8ab85128b9b8f663e5e92",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/__init__.py"
+    },
+    {
+      "bytes": 3320,
+      "sha256": "a34ed4cbce2bc73ca135f92fad807e220f2041e2afe5e341cda1d209e291ba28",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/cli.py"
+    },
+    {
+      "bytes": 2386,
+      "sha256": "a6bec08f36fc17eb9cd65d11f35dadf1d8cdcf5fea5e41f3f91c401733d07ddd",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/config.py"
+    },
+    {
+      "bytes": 3126,
+      "sha256": "c11f82994502a762d93cd49a198c450d3c548529bc16c1d93b39e593b0913166",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/environment.py"
+    },
+    {
+      "bytes": 16108,
+      "sha256": "c4efbbf8394bc93c507e991df286e05a8587136d1f11546b793f5e49414dfe1c",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/generation.py"
+    },
+    {
+      "bytes": 3174,
+      "sha256": "e97420e763ebd9317c575ec1d17e05c7ff8d79766836118735d70d7821ca0a79",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/io.py"
+    },
+    {
+      "bytes": 6773,
+      "sha256": "65eb89637fb6f4d477d35c03ef242ad397bdcd3db2a58b730c8c04c55e9a2cbe",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/methods.py"
+    },
+    {
+      "bytes": 1570,
+      "sha256": "3e17cbb8b07266e0d1da21e3553d9f6f14d6b6851563d88967847973b25e0c79",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/observation.py"
+    },
+    {
+      "bytes": 16972,
+      "sha256": "90c63d2c75b0bf02c4a4533f0a73931e488b1d695e65ea1acee3af71c8423750",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/reporting.py"
+    },
+    {
+      "bytes": 5586,
+      "sha256": "6bc6945771c38a1d84a14685dd93e93a3c720ce898d2031344e1a3ad57d1ee7e",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/verification.py"
+    },
+    {
+      "bytes": 3401,
+      "sha256": "4bc2b2af3e68dc12dd7a68d2ee61171b1fef49b74d93233dc83912c63b444121",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/worker.py"
+    },
+    {
+      "bytes": 12530,
+      "sha256": "9c9529718df3f20fd56f135b5daeea39533089fd7ad579428e6229dc5a7656b5",
+      "kind": "repository_source",
+      "path": "src/neurobold_bench/workflow.py"
+    },
+    {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "kind": "repository_source",
+      "path": "vendor/ou/LICENSE"
+    },
+    {
+      "bytes": 1583,
+      "sha256": "3940171a0f23e512f5604e5ea0c4556708cf07d554381289d142c1e04ae75326",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/__init__.py"
+    },
+    {
+      "bytes": 12762,
+      "sha256": "611a38e443189799f511462cef15c59e13503b2abd258feaf3a4fc1e665a04ac",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/artifact.py"
+    },
+    {
+      "bytes": 5144,
+      "sha256": "6bcb9b5ed9516d2212b70f0f82712ce27d1ba5d9a524f9646c409e2137b1fd6a",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/author_fit.py"
+    },
+    {
+      "bytes": 30270,
+      "sha256": "faa45c16f17b0cd4eff93b79b5ca147da7f1b955a730181e6bea47d9372e01a9",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/benchmark_worker.py"
+    },
+    {
+      "bytes": 5693,
+      "sha256": "60eaf18e4dcc32f7b81504a0ab8b21bcd1428b6e9eb3492e3424c74faf974bf0",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/cli.py"
+    },
+    {
+      "bytes": 8491,
+      "sha256": "636d21103564326ff252f7208ede2b79b522f1888bc8a03637ad70470124f84f",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/config.py"
+    },
+    {
+      "bytes": 8258,
+      "sha256": "04da1fff9a26aa607ff79bf9bb4edf0a91f9bf38af92b72f620f2596986c744f",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/diagnostics.py"
+    },
+    {
+      "bytes": 5401,
+      "sha256": "76477a0cc991077c7996a4a34eec66f3f1f714cb4471cd63a725967a48de3873",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/dynamics.py"
+    },
+    {
+      "bytes": 10658,
+      "sha256": "47a5d3e5e00ebfa1295307c090800d2cf0b40373ad55b5acdd7e9ea8990c98ce",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/generator.py"
+    },
+    {
+      "bytes": 10465,
+      "sha256": "e5540215c96bd13dec3b227510bce75d1b21f1926d2e31da64448dc6cb08e657",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/hrf.py"
+    },
+    {
+      "bytes": 4989,
+      "sha256": "a8a4efd46e6da442da416db59331293a861e8b0622d1a781e36982d24033c84d",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/observation.py"
+    },
+    {
+      "bytes": 5695,
+      "sha256": "f041a14622b3983b3e1399d65a54b34e4731ceb297820e8b689d5397928fb25f",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/resources/hrf_prior_spm12_r7771_10000.npz"
+    },
+    {
+      "bytes": 5971,
+      "sha256": "d7b74de9b7ef87a5ede21045687cff142c4f17264274d52231bfaa6da976b2f3",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/simulation.py"
+    },
+    {
+      "bytes": 4749,
+      "sha256": "8c78ef37ebe3df23ad177129301c0e01101b2d62c6403ddd94c3e4cbcb522f39",
+      "kind": "repository_source",
+      "path": "vendor/ou/dccov_signalgen/visualization.py"
+    },
+    {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/LICENSE"
+    },
+    {
+      "bytes": 1074,
+      "sha256": "52b7f66d4e1e5b911aed108223ffc2a3d08e384eb6d945dae8c18ba4590f57f5",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/__init__.py"
+    },
+    {
+      "bytes": 12882,
+      "sha256": "2653424c175d116fa3e759e6515ed338fbb41648b3ba7ae64b4fcd9dd9ceece1",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/artifacts.py"
+    },
+    {
+      "bytes": 4418,
+      "sha256": "2d2ebce66cad76b26b474b1f01b09aa93fcabae3d356cc9dd9021281a5cd92da",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/calibration.py"
+    },
+    {
+      "bytes": 3362,
+      "sha256": "6ea75796a4f40f600c46954cd26f28dcc7fcafce8ebb14d04f69bf283d5a8f83",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/cli.py"
+    },
+    {
+      "bytes": 13435,
+      "sha256": "1d9b98355ed60345b0510e0dda7b9242e7b7b609e321c86addd894c7d0c95498",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/config.py"
+    },
+    {
+      "bytes": 4072,
+      "sha256": "54c4a72268805cbdbe1618888a5650d6fb09194ebae7e541db26b466b83d45e1",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/continuous.py"
+    },
+    {
+      "bytes": 10971,
+      "sha256": "5379abc775236b6c3587e0edc6d57fe4d35a091fd0501986944c296cf0c9eb0a",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/diagnostics.py"
+    },
+    {
+      "bytes": 5449,
+      "sha256": "42d2f831b618541f88df1191591e1f94b546ac7bcb926e14538bb65d0a8a9273",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/fmri_calibration.py"
+    },
+    {
+      "bytes": 4555,
+      "sha256": "99c1cdb99957cd0c1eba3ae4ff606a48a16156e43bdfe0012402041c7906e926",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/observation.py"
+    },
+    {
+      "bytes": 3166,
+      "sha256": "59e6ae874e04ac616015c52b5d819ea3d62b8f75d322b8aad34fb5f1bfc6b238",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/octave_config.py"
+    },
+    {
+      "bytes": 11902,
+      "sha256": "2ddb0c70d5379a0fccc43c1a61b70caf7a37866b073eae2bb43c658b33868dbb",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/simulation.py"
+    },
+    {
+      "bytes": 2087,
+      "sha256": "850d44bfb38a21bb6d84be22de65e7d49d6f952dc3316e098cb71edddfeb4494",
+      "kind": "repository_source",
+      "path": "vendor/plrnn/plrnn_signal/workflows.py"
+    },
+    {
+      "bytes": 8744,
+      "sha256": "f6cb36b4d764da6b401f462737634184c282127caf244cec214ea7cbbdca2548",
+      "kind": "repository_source",
+      "path": "vendor/topology.py"
+    },
+    {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "kind": "repository_source",
+      "path": "vendor/tvb/LICENSE"
+    },
+    {
+      "bytes": 2729,
+      "sha256": "a38683b2e9f6824e294d822fed09c5ba666c9dcb78286fc58623d73f0269798e",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/code/Q5/dCCov_rsfMRI-neurocausalbench/docs/reproduction/SOURCE_AUDIT.md"
+    },
+    {
+      "bytes": 1177705,
+      "sha256": "c990cc6ff85e6ee3d2faeaebafb0889ea06fba0ee5c1fa4cc3952875de40944e",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/papers/Q5_Hidden-variable_dynamics_models/pdf/Analyzing asymmetry in brain hierarchies with a linear state-space model of resting-state fMRI data.pdf"
+    },
+    {
+      "bytes": 43902232,
+      "sha256": "c3fc66ac2920925e84579ac680102b4042121e4f2956f958e29aa40d80542010",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/code/Q5/dCCov_rsfMRI-neurocausalbench/data/data.mat"
+    },
+    {
+      "bytes": 1029,
+      "sha256": "86d04b0a456b860c57db24f42f3c2d9e709e535c304ef1b49e9fe2d2293b91b7",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/code/Q5/dCCov_rsfMRI-neurocausalbench/signalgen/resources/HRF_REFERENCE.json"
+    },
+    {
+      "bytes": 11630,
+      "sha256": "30df76904fe5290775025452a19373982e513d4bd1c5d7b493b328dd267928e3",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/docs/reproduction/DECISIONS.md"
+    },
+    {
+      "bytes": 4193,
+      "sha256": "69309fdc6f7a6102008d928a25daaa088e9458415c03dc870ec0283a303d81ea",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/docs/superpowers/specs/2026-09-24-plrnn-bold-neurocausalbench-phase-d-design.md"
+    },
+    {
+      "bytes": 8065,
+      "sha256": "d312187dcb34b8b58bd68c9c9c4497959963b36b05cfad3f7c3cec1ff9f188dd",
+      "kind": "external_historical_source_not_copied",
+      "source_id": "historical/coworker/liuxiang/Q5_results/main_result_packs/PLRNN-BOLD/code/upstream-derived/code_PLRNNs/code_PLRNNreg_BOLD_SSM/PLRNNreg_BOLD_SSM/PLRNN_BOLD.m"
+    }
+  ],
+  "excluded": "OCR, original page previews, notebooks content/outputs, author MAT, experiments, private environments, download logs, review development tools"
+}

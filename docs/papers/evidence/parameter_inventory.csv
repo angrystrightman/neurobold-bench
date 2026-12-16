@@ -1,0 +1,170 @@
+model,field,value_json,source_category,explanation,source
+common,n,20,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,frames,1200,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,burn_s,60.0,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,topologies,"[""S1_random_dag"", ""S2_chain_amplify"", ""S3_common_cause"", ""S4_bidirectional"", ""S5_hub_dominant""]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,seeds,"[20260625, 20260626, 20260627, 20260628, 20260629, 20260630, 20260631, 20260632, 20260633, 20260634]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,noises,"[""clean"", ""20db"", ""10db"", ""5db""]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,methods,"[""pc"", ""lingam"", ""dagma"", ""granger"", ""transfer_entropy""]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,attempts_per_method,1,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,generation_timeout_s,1800,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,method_timeout_s,600,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,normalization,"""translation-first-zscore-v2""",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,normalization_tolerance,1e-12,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,snr_warning_tolerance_db,0.5,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,snr_policy,"""warn_only_never_redraw_or_rescale""",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,min_free_gib,6,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,replay_performed,false,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+common,stationarity_certified_by_burn_duration,false,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,tvb_commit,"""fe9e4d4c65b5a5ec85ae802b66e560e808450556""",upstream_implementation,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,dt_s,0.002,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,output_interval_s,0.5,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,couplings,"[0.1, 0.3, 0.6]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,coupling_name,"""k""",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,coupling_definition,"""Linear(a=k,b=0), mean nonzero connectivity weight=1; local model coefficients still apply""",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,requested_delays_ms,"[5.0, 10.0, 15.0]",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,speed_mm_per_ms,4.0,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,monitor,"""native Bold only""",benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,hrf_internal_period_ms,4.0,upstream_implementation,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,hrf_length_ms,20000.0,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,hrf_parameters,"{""tau_s"": 0.8, ""tau_f"": 0.4, ""k_1"": 5.6, ""V_0"": 0.02}",upstream_implementation,"Current configuration, not a completed-run result",evidence/current_models.json
+tvb,ntau,0.0,benchmark_defined,"Current configuration, not a completed-run result",evidence/current_models.json
+plrnn,label,"""PLRNN–BOLD""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,environment,"""plrnn""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,engine,"""plrnn""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,dt_s,3.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,output_interval_s,3.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,couplings,"[0.5, 1.0, 1.5]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,coupling_name,"""c""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,coupling_definition,"""W=0.25*c*raw/mean(nonzero raw)""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,parameters.A_diagonal,0.6,benchmark_defined,"Koppe2019 Eq.1 supplies mechanism, not these fixed values",evidence/current_models.json
+plrnn,parameters.Sigma_diagonal,0.04,benchmark_defined,"Koppe2019 Eq.1 supplies mechanism, not these fixed values",evidence/current_models.json
+plrnn,parameters.mu0,0.0,benchmark_defined,"Koppe2019 Eq.1 supplies mechanism, not these fixed values",evidence/current_models.json
+plrnn,parameters.h,0.0,benchmark_defined,"Koppe2019 Eq.1 supplies mechanism, not these fixed values",evidence/current_models.json
+plrnn,parameters.input_dimension,0,benchmark_defined,"Koppe2019 Eq.1 supplies mechanism, not these fixed values",evidence/current_models.json
+plrnn,parameters.activation,"""relu""",paper_mechanism,Koppe2019 PDF p.4 Eq.1 explicitly defines ReLU activation,evidence/current_models.json
+plrnn,max_abs_state,10.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,bold_drive,"""latent z (no extra ReLU)""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,hrf,"""canonical SPM [6,16,1,1,6,0,32], 11 taps at TR=3s""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,initial_history,"""z[0]=mu0+epsilon[0]""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+plrnn,burn_warning,"""60s is fixed, not a certification of stationarity across the grid""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,label,"""dC-Cov OU–FIR–BOLD""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,environment,"""ou""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,engine,"""ou""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,dt_s,1.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,output_interval_s,1.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,couplings,"[0.1, 0.2, 0.3]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,coupling_name,"""r""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,coupling_definition,"""A=-lambda*I+lambda*r*raw/mean(nonzero raw)""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,parameters.lambda,0.9161179640908408,author_artifact_summary,mouse original_fit median; isotropic/uniform use is benchmark-defined,evidence/current_models.json
+ou,parameters.q,0.0004423915463317282,author_artifact_summary,mouse original_fit median; isotropic/uniform use is benchmark-defined,evidence/current_models.json
+ou,max_abs_state,1.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,bold_drive,"""OU latent x, diagonal region FIR""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,hrf_prior_sha256,"""f041a14622b3983b3e1399d65a54b34e4731ceb297820e8b689d5397928fb25f""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,hrf_taps,18,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+ou,initial_history,"""exact stationary Gaussian, requires strictly stable A""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,label,"""TVB Generic2D–BOLD""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,environment,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,engine,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,tvb_model,"""Generic2dOscillator""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,integrator,"""HeunStochastic""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,bold_drive,"""V""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,state_order,"[""V"", ""W""]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,nsig,"[2e-06, 0.0]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,max_abs_state,100.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,parameters.tau,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.I,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.a,-2.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.b,-10.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.c,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.d,0.0004,benchmark_defined,slow BOLD recipe .0004; upstream default .02,evidence/current_models.json
+generic2d,parameters.e,3.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.f,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.g,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.alpha,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.beta,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,parameters.gamma,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+generic2d,initial_history,"""constant history; V uniform[-.25,-.15], W uniform[-.15,.15], named default_rng""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+generic2d,native_bounds,null,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,label,"""TVB RWW–BOLD""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,environment,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,engine,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,tvb_model,"""ReducedWongWang""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,integrator,"""EulerStochastic""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,bold_drive,"""S""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,state_order,"[""S""]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,nsig,[1e-05],configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,parameters.a,0.27,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.b,0.108,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.d,154.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.gamma,0.641,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.tau_s,100.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.w,1.0,upstream_example,fixed official RWW notebook; not trait default or all paper settings,evidence/current_models.json
+rww,parameters.J_N,0.2609,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww,parameters.I_o,0.3,upstream_example,fixed official RWW notebook; not trait default or all paper settings,evidence/current_models.json
+rww,initial_history,"""official model.initial uniform[0,1], independent named RandomState""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww,native_bounds,"[[0.0, 1.0]]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,label,"""TVB RWW-EI–BOLD (Se only)""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,environment,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,engine,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,tvb_model,"""ReducedWongWangExcInh""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,integrator,"""EulerStochastic""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,bold_drive,"""S_e""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,state_order,"[""S_e"", ""S_i""]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,nsig,"[1e-05, 1e-05]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,fic,false,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,parameters.a_e,310.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.b_e,125.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.d_e,0.16,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.gamma_e,0.000641,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.tau_e,100.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.w_p,1.4,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.W_e,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.J_N,0.15,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.a_i,615.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.b_i,177.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.d_i,0.087,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.gamma_i,0.001,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.tau_i,10.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.J_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.W_i,0.7,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.I_o,0.382,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.I_ext,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.G,2.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,parameters.lamda,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+rww_ei,initial_history,"""official model.initial uniform[0,1], independent named RandomState""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+rww_ei,native_bounds,"[[0.0, 1.0], [0.0, 1.0]]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,label,"""TVB Wilson–Cowan–BOLD (E only)""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,environment,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,engine,"""tvb""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,tvb_model,"""WilsonCowan""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,integrator,"""HeunStochastic""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,bold_drive,"""E""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,state_order,"[""E"", ""I""]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,nsig,"[1e-06, 0.0]",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,max_abs_state,100.0,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,parameters.c_ee,12.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.c_ei,12.0,benchmark_defined,background-fluctuation recipe; differs from default/1972 Fig.4,evidence/current_models.json
+wilson_cowan,parameters.c_ie,13.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.c_ii,11.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.tau_e,10.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.tau_i,10.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.a_e,1.2,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.b_e,2.8,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.c_e,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.a_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.b_i,4.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.c_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.theta_e,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.theta_i,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.r_e,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.r_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.k_e,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.k_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.alpha_e,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.alpha_i,1.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.P,0.5,benchmark_defined,background-fluctuation recipe; differs from default/1972 Fig.4,evidence/current_models.json
+wilson_cowan,parameters.Q,0.0,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,parameters.shift_sigmoid,true,upstream_default,fixed fe9e4d4 implementation; not a claim that every paper experiment uses this value,evidence/current_models.json
+wilson_cowan,initial_history,"""isolated equilibrium root([.17,.06],tol=1e-11), residual<=1e-10, constant region/history""",configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
+wilson_cowan,native_bounds,null,configuration_or_provenance,See per-model analysis for paper/default/benchmark distinction,evidence/current_models.json
