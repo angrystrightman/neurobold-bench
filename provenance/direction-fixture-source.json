@@ -1,0 +1,6 @@
+{
+  "source": "reproduction_signal_generation/code/Q4/TVB_REGION_RAW/benchmarks/neurocausalbench/src/dccov_neurocausalbench/direction_contract.py",
+  "sha256": "f05cd3b910f7a151251986835fbfcb9e66aa36f512a172b871d8e517e0197a27",
+  "adaptation": "Original 700-point static and lagged fixture constructions, only five selected backends. No CCM or PCMCI+ execution. Strengthened PC check additionally requires the known skeleton edge.",
+  "destination": "scripts/direction_fixtures.py"
+}

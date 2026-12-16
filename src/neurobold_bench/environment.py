@@ -54,9 +54,10 @@ def probe(name):
 
 
 def setup():
+    install_env = {**os.environ, 'UV_PYTHON_INSTALL_DIR': os.environ.get('UV_PYTHON_INSTALL_DIR', str(ROOT / '.cache/python'))}
     for name in ENVIRONMENTS:
         subprocess.run(['uv', 'sync', '--locked', '--python', '3.11.15', '--project', str(ROOT / 'environments' / name),
-                        '--cache-dir', str(ROOT / '.cache/uv')], check=True, cwd=ROOT)
+                        '--cache-dir', str(ROOT / '.cache/uv')], check=True, cwd=ROOT, env=install_env)
     return doctor()
 
 
