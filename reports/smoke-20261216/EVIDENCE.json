@@ -1,0 +1,31 @@
+{
+  "grid_sha256": "9de47ed2b2358b3f17e9bb2cd215eb20350355b8e7fe5598f1c5dfa90f62fc78",
+  "method_states": {
+    "completed": 120
+  },
+  "observation_states": {
+    "COMPLETED": 24
+  },
+  "producer_commit": "29babdb07b7d5402f659c519aaa147360223e9aa",
+  "reporting_only_no_new_science": true,
+  "run_manifest_sha256": "d207e90716d41c47036593ecaea7e55e965d98f515c5a303ead405ac234d4744",
+  "run_status": "COMPLETE",
+  "science_wall_seconds": 582.1391503512859,
+  "source_identity": "0fa41503778e240a7522edc0e6f1ebcc6b2b517cd5703e32fe2705c982ba05bc",
+  "tables": {
+    "conditions": 24,
+    "metrics": 120,
+    "paired_noise": 90,
+    "parents": 6,
+    "runtime": 120
+  },
+  "verification": {
+    "counts": {
+      "attempts": 120,
+      "parents": 6
+    },
+    "errors": [],
+    "passed": true,
+    "scope": "saved-file integrity only; no new generation/replay/method fit"
+  }
+}

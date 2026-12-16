@@ -6,6 +6,8 @@
 
 协作者（包括协作者的 Codex）请先阅读本页，再读 [COWORKER_GUIDE.md](COWORKER_GUIDE.md)。仓库不放 `AGENTS.md`，所以需要显式将这两个文件交给助手阅读。
 
+本地已完成一次六模型 smoke：**6条父轨迹、24个观测条件、120次方法运行**，见 [实际结果报告](reports/smoke-20261216/REPORT.md)。完整网格尚未运行；这不是六模型科学优劣的结论。
+
 ## 1. 先确认本次实际跑什么
 
 所有模型 N=20；五种拓扑 S1–S5；完整计划为10个 seed、三档模型内 coupling、四档观测（clean/20/10/5 dB）。
@@ -30,7 +32,7 @@ PLRNN/OU 的保存序列包含 t=0，因此末时间戳比 `frames×interval` �
 |RWW-EI|k=0.1/0.3/0.6|nsig=[1e−5,1e−5]；Euler；仅S_e进入BOLD；不做FIC|
 |Wilson–Cowan|k=0.1/0.3/0.6|P=0.5、Q=0；nsig=[1e−6,0]；Heun；仅E进入BOLD|
 
-完整参数（包括所有局部系数、初态规则、HRF）在 [configs/models.json](configs/models.json)。TVB 三档是 `Linear(a=k,b=0)`，仍会经过各局部模型自身的系数，不能解释成跨模型等强。TVB使用固定官方提交的原生 `Bold`，不额外跑Raw或TemporalAverage；BOLD内部4ms平均保持原实现。请求5/10/15ms延迟由人工长度20/40/60mm和速度4mm/ms构造；dt=2ms时实际离散为4/10/16ms，均保存。
+完整参数（包括所有局部系数、初态规则、HRF）在 [configs/models.json](configs/models.json)，机制与历史实验区别见 [MODEL_NOTES](docs/MODEL_NOTES.md)。TVB 三档是 `Linear(a=k,b=0)`，仍会经过各局部模型自身的系数，不能解释成跨模型等强。TVB使用固定官方提交的原生 `Bold`，不额外跑Raw或TemporalAverage；BOLD内部4ms平均保持原实现。请求5/10/15ms延迟由人工长度20/40/60mm和速度4mm/ms构造；dt=2ms时实际离散为4/10/16ms，均保存。
 
 ## 2. 一次安装、先查计划
 

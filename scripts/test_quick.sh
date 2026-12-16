@@ -9,3 +9,4 @@ done
 environments/methods/.venv/bin/python -m unittest discover -s tests -p test_methods.py
 environments/plrnn/.venv/bin/python -m unittest discover -s tests -p test_plrnn_config.py
 environments/tvb/.venv/bin/python -m unittest discover -s tests -p test_adapters.py
+environments/tvb/.venv/bin/python -m unittest discover -s tests -p test_storage.py

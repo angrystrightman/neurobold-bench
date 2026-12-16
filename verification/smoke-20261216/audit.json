@@ -1,0 +1,105 @@
+{
+  "errors": [],
+  "figures": [
+    {
+      "file": "noise-generic2d-S2-k0.3.png",
+      "sha256": "203039d45279449a48b5c0fc1e3b305208ae84050f27e0fb4d17d4c1fa1f8bba",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "noise-ou-S2-k0.2.png",
+      "sha256": "4900579e4b54791e794f5fdc546af798546f36158ebea989b1849d4dbc84684a",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "noise-plrnn-S2-k1.png",
+      "sha256": "f3365c12aa839e4c1fd16e69d736a4d496ad48db65f0974191ffc4f915ac43ac",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "noise-rww-S2-k0.3.png",
+      "sha256": "71f9a3b850acec700e9d3958a688589d69aac5b69a914611d9e8f67d612d8eca",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "noise-rww_ei-S2-k0.3.png",
+      "sha256": "ad9c02f78d3df31d63522751a742d55c511d9cd517fbaa9f8eedc7fd24eee0a0",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "noise-wilson_cowan-S2-k0.3.png",
+      "sha256": "38a65c272fe783313b80003337de43d09f1655065bae0ee495a6f2a082f1eac8",
+      "size": [
+        1681,
+        1228
+      ]
+    },
+    {
+      "file": "signal-generic2d.png",
+      "sha256": "15aac31b3f887731103461cbcef9779c51176e6629b5e541b8f06fc15f27442f",
+      "size": [
+        1681,
+        737
+      ]
+    },
+    {
+      "file": "signal-ou.png",
+      "sha256": "63b7862e404148a889f03afe97e89c05a116523500b371561f1bfabffcb0d0dc",
+      "size": [
+        1681,
+        737
+      ]
+    },
+    {
+      "file": "signal-plrnn.png",
+      "sha256": "4a0a292897880d27ff243719340b716baea60c15f6b4507beb7a28bb412086e3",
+      "size": [
+        1681,
+        737
+      ]
+    },
+    {
+      "file": "signal-rww.png",
+      "sha256": "495b3727ff75b6778357b33b6ae338e581de641142bfbf13e1d01e8970036cab",
+      "size": [
+        1681,
+        737
+      ]
+    },
+    {
+      "file": "signal-rww_ei.png",
+      "sha256": "ee48cee7745c6eae2593f9db102acdfd1c82b41df976a54e94b765dadc933887",
+      "size": [
+        1681,
+        737
+      ]
+    },
+    {
+      "file": "signal-wilson_cowan.png",
+      "sha256": "74e058f21d9140b820b998d0f20f626313a0c6399503e327a7f9722719292f23",
+      "size": [
+        1681,
+        737
+      ]
+    }
+  ],
+  "metric_rows": 120,
+  "paired_rows": 90,
+  "passed": true,
+  "scope": "exact CSV/source value and pairing checks; image size and inspection sheets, not automatic visual approval"
+}

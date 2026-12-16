@@ -1,0 +1,42 @@
+{
+  "aggregation": "raw seed curves plus median in each model/topology/coupling cell",
+  "claim": "Within-topology paired noise response, not a cross-model ranking",
+  "denominator": "N*(N-1) directed pairs; PC unordered skeleton tabulated separately",
+  "dimensions_mm": [
+    [
+      178,
+      130
+    ],
+    [
+      178,
+      78
+    ]
+  ],
+  "formats": [
+    "png@240dpi",
+    "svg"
+  ],
+  "forms": [
+    "four directed-method small multiples",
+    "raw-amplitude time trace"
+  ],
+  "metric": "AP=average_precision_score",
+  "order": [
+    "pc",
+    "lingam",
+    "dagma",
+    "granger",
+    "transfer_entropy"
+  ],
+  "palette": [
+    "#1F6F5F",
+    "#909690"
+  ],
+  "references": [
+    "GPT-6 Astra quantitative grammar",
+    "Professional benchmark table",
+    "HealthBench reliability line grammar"
+  ],
+  "trace_selection": "first planned parent per model, region0, retained data; no score selection",
+  "uncertainty": "no confidence intervals; show all completed seeds, missing as gaps"
+}

@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dagma": {
+      "axes": [
+        "source",
+        "target"
+      ],
+      "backend": "dagma",
+      "directionality": "directed",
+      "fixture_hash": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "forward": 1.1611479090723138,
+      "input_sha256": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "metadata": {
+        "lambda1": 0.05,
+        "loss_type": "l2",
+        "w_threshold": 0.0
+      },
+      "method": "dagma",
+      "passed": true,
+      "reverse": 2.6284144167077017e-05,
+      "runtime_seconds": 1.698341991752386,
+      "status": "completed",
+      "version": "1.1.1"
+    },
+    "granger": {
+      "axes": [
+        "source",
+        "target"
+      ],
+      "backend": "statsmodels",
+      "directionality": "directed",
+      "fixture_hash": "af41b99c84226cd2be07f1e294b53f0aeb2777e11c0b3dd24c9e90602a077cbe",
+      "forward": 41645.48124218917,
+      "input_sha256": "af41b99c84226cd2be07f1e294b53f0aeb2777e11c0b3dd24c9e90602a077cbe",
+      "metadata": {
+        "best_lag_is_not_transmission_delay": true,
+        "maxlag": 3,
+        "pairwise": true,
+        "score": "maximum F over nested orders 1..3"
+      },
+      "method": "granger",
+      "passed": true,
+      "reverse": 0.8090129763527628,
+      "runtime_seconds": 0.05122864246368408,
+      "status": "completed",
+      "version": "0.14.6"
+    },
+    "lingam": {
+      "axes": [
+        "source",
+        "target"
+      ],
+      "backend": "lingam",
+      "directionality": "directed",
+      "fixture_hash": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "forward": 1.1906674536955495,
+      "input_sha256": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "metadata": {
+        "causal_order": [
+          2,
+          0,
+          1
+        ],
+        "random_state": 20260625,
+        "transpose_count": 1
+      },
+      "method": "lingam",
+      "passed": true,
+      "reverse": 0.0,
+      "runtime_seconds": 4.222158584743738,
+      "status": "completed",
+      "version": "1.12.2"
+    },
+    "pc": {
+      "axes": [
+        "source",
+        "target"
+      ],
+      "backend": "causal-learn",
+      "directionality": "symmetric",
+      "fixture_hash": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "forward": 1.0,
+      "input_sha256": "0857d5819cf7950d6e85e8afbc4627333624362f673f1f464912e8016ddc25b6",
+      "metadata": {
+        "alpha": 0.05,
+        "task": "skeleton_only",
+        "test": "fisherz"
+      },
+      "method": "pc",
+      "passed": true,
+      "reverse": 1.0,
+      "runtime_seconds": 3.3681511133909225,
+      "status": "completed",
+      "version": "0.1.4.8"
+    },
+    "transfer_entropy": {
+      "axes": [
+        "source",
+        "target"
+      ],
+      "backend": "pyinform",
+      "directionality": "directed",
+      "fixture_hash": "af41b99c84226cd2be07f1e294b53f0aeb2777e11c0b3dd24c9e90602a077cbe",
+      "forward": 1.7740987427888315,
+      "input_sha256": "af41b99c84226cd2be07f1e294b53f0aeb2777e11c0b3dd24c9e90602a077cbe",
+      "metadata": {
+        "bins": 6,
+        "pairwise": true,
+        "source_lag": 1,
+        "target_history_k": 1
+      },
+      "method": "transfer_entropy",
+      "passed": true,
+      "reverse": 0.15815312590342082,
+      "runtime_seconds": 0.016070213168859482,
+      "status": "completed",
+      "version": "0.2.0"
+    }
+  },
+  "fits": 5,
+  "passed": true,
+  "science_wall_seconds": 9.369237899780273,
+  "scope": "five original direction fixtures; not standardized performance benchmark; no PC direction claim"
+}

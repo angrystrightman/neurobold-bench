@@ -105,7 +105,7 @@ def generate_tvb(cfg, p, stage, storage):
         import h5py
         full = h5py.File(stage / 'full_state.h5', 'x')
         for name in ['states', 'noise_driver']:
-            full.create_dataset(name, (steps, states, n), dtype='f8', chunks=(1000, states, n), compression='gzip')
+            full.create_dataset(name, (steps, states, n), dtype='f8', chunks=(min(1000, steps), states, n), compression='gzip')
         full.attrs['axes'] = 'step,state,node'
         full.attrs['dt_s'] = cfg['dt_s']
         full.attrs['noise_driver_definition'] = 'native noise.generate before integrator scaling; NOT final state kick'

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "errors": [],
+  "counts": {
+    "parents": 6,
+    "attempts": 120
+  },
+  "scope": "hashes + saved-array algebra + saved-score metric check; no generation, integration, or fitting",
+  "saved_arrays_checked": {
+    "observations": 24,
+    "scores": 120
+  }
+}

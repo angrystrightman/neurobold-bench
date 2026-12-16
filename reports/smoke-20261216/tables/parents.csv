@@ -1,0 +1,7 @@
+coupling,id,model,n,seed,topology,status,generation_seconds,subprocess_wall_seconds,error,source
+1.0,plrnn-N20-S2_chain_amplify-s20260625-c1,plrnn,20,20260625,S2_chain_amplify,completed,0.059737060219049454,1.0710455887019634,,parents/plrnn-N20-S2_chain_amplify-s20260625-c1/result.json
+0.2,ou-N20-S2_chain_amplify-s20260625-r0.2,ou,20,20260625,S2_chain_amplify,completed,0.025215353816747665,4.311077646911144,,parents/ou-N20-S2_chain_amplify-s20260625-r0.2/result.json
+0.3,generic2d-N20-S2_chain_amplify-s20260625-k0.3,generic2d,20,20260625,S2_chain_amplify,completed,92.45232047513127,93.29332441091537,,parents/generic2d-N20-S2_chain_amplify-s20260625-k0.3/result.json
+0.3,rww-N20-S2_chain_amplify-s20260625-k0.3,rww,20,20260625,S2_chain_amplify,completed,80.69910932332277,81.33856254816055,,parents/rww-N20-S2_chain_amplify-s20260625-k0.3/result.json
+0.3,rww_ei-N20-S2_chain_amplify-s20260625-k0.3,rww_ei,20,20260625,S2_chain_amplify,completed,86.69540042057633,87.45907847210765,,parents/rww_ei-N20-S2_chain_amplify-s20260625-k0.3/result.json
+0.3,wilson_cowan-N20-S2_chain_amplify-s20260625-k0.3,wilson_cowan,20,20260625,S2_chain_amplify,completed,106.96350457519293,107.80768809840083,,parents/wilson_cowan-N20-S2_chain_amplify-s20260625-k0.3/result.json

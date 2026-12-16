@@ -73,6 +73,9 @@ def run(out, *, profile='smoke', models=MODELS, workers=2, budget_hours=2., resu
                 'parameters': {m: model_config(m) for m in models}}
         if resume:
             manifest = read_json(out / 'manifest.json')
+            # A controller may have finalized after reserve_output's precheck.
+            if manifest.get('finalized'):
+                raise ValueError('finalized run cannot resume')
             if manifest['identity'] != current_identity or read_json(out / 'grid.json') != spec or manifest['producer_commit'] != _git_commit():
                 raise ValueError('resume identity/grid/lock mismatch')
             # Unsealed partial tasks are never overwritten or silently rerun.

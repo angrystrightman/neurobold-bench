@@ -55,6 +55,21 @@ class WorkflowTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 run(root, models=['plrnn'], budget_hours=1, resume=True)
 
+    def test_recheck_finalized_after_acquiring_lock(self):
+        import neurobold_bench.workflow as workflow
+        with tempfile.TemporaryDirectory() as tmp, patch('neurobold_bench.workflow.doctor', return_value={'passed': True}):
+            root = Path(tmp) / 'run'
+            run(root, models=['plrnn'], budget_hours=1e-8)
+            reserve = workflow.reserve_output
+            def finalize_between_precheck_and_lock(path, resume):
+                reserve(path, resume)
+                m = read_json(path / 'manifest.json')
+                m['finalized'] = True
+                write_json(path / 'manifest.json', m)
+            with patch('neurobold_bench.workflow.reserve_output', finalize_between_precheck_and_lock):
+                with self.assertRaises(ValueError):
+                    run(root, models=['plrnn'], budget_hours=1e-8, resume=True)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -177,13 +177,13 @@ def report(run, out):
     lines += ['', 'PLRNN/OU 含 t=0 初始样本，因此末时间戳比“frames×间隔”的名义时长少一个间隔；TVB 首 retained 时间为0.5秒。60秒是固定 warm-up，不证明全网格已稳态。',
         'GT 统一为参数矩阵[target,source]的非对角支撑转置。PLRNN为W；OU为连续A而不是exp(AΔt)；TVB为结构连接而非BOLD预测图。',
         'clean仍有过程噪声；三个noisy条件共用同一标准正态noise base。每个观测按区域标准化，仅方法输入标准化，原始BOLD不改。', '',
-        '## 耗时口径', '', '|模型|生成函数累计/s（含burn-in）|父进程累计/s|方法fit累计/s|方法进程累计/s|', '|---|---:|---:|---:|---:|']
+        '## 耗时口径', '', '|模型|生成函数累计/s（含burn-in）|父进程累计/s|方法wrapper累计/s（含导入）|方法进程累计/s|', '|---|---:|---:|---:|---:|']
     for model in spec['models']:
         ps = [p for p in tables['parents'] if p['model'] == model]
         ms = [m for m in tables['runtime'] if m['model'] == model]
         sums = [sum(r.get(k) or 0 for r in rows) for rows, k in [(ps, 'generation_seconds'), (ps, 'subprocess_wall_seconds'), (ms, 'runtime_seconds'), (ms, 'subprocess_wall_seconds')]]
         lines.append('|' + model + '|' + '|'.join(f'{s:.2f}' for s in sums) + '|')
-    lines += ['', '累计方法时间是worker时间，不能与并行运行墙钟相加。timeout/failed没有有效fit计时则留空在逐attempt表；上表加总的是已记录值，不意味着失败不耗时。', '',
+    lines += ['', '累计方法时间是worker时间，不能与并行运行墙钟相加。wrapper计时包含backend导入与拟合/评分，不是纯算法内核计时；方法进程还包含解释器启动、读写与评价。timeout/failed没有有效wrapper计时则留空在逐attempt表；上表加总的是已记录值，不意味着失败不耗时。', '',
         '## 分模型、拓扑、coupling结果', '', 'AP 是 Average Precision，不是判断准确率；AP lift 在每条件用 AP/prevalence 计算。AUROC、oracle Best F1 等完整值在 [metrics.csv](tables/metrics.csv)。oracle F1 阈值使用当前GT，不是held-out结果。PC始终为unordered skeleton。']
     for model in spec['models']:
         lines += ['', '### ' + model, '', '|topology|coupling|noise|method|status|AP|AUROC|', '|---|---:|---|---|---|---:|---:|']
@@ -205,6 +205,7 @@ def report(run, out):
             if image.startswith('noise-' + model + '-') or image == 'signal-' + model + '.png':
                 lines += ['', f'![{image}](figures/{image})']
         lines += ['', '噪声图：每条灰线是同一父轨迹的配对观测，teal为该条件的中位数；不构造置信区间。PC未混入有向曲线。',
+            '信号图使用各模型原始幅值，纵轴独立缩放；不同模型的幅值没有跨模型生理标定，不能据图高低比较活动强弱。',
             '真实 noisy−clean 配对差在 [paired_noise.csv](tables/paired_noise.csv)，不是两个总体中位数相减。AP上升不意味着观测噪声促进底层传播。']
     lines += ['', '## 研究与工程边界', '',
         '- 六种生成机制的coupling、采样间隔、HRF和GT含义不同，不发布跨模型通用排行榜。相同1200帧不等于相同名义时长或有效样本量。',
